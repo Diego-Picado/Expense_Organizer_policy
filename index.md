@@ -41,19 +41,15 @@ Users remain responsible for any information they voluntarily export or share ou
 
 Expense Organizer provides functionality that allows users to export and import their expense records.
 
-Exported files may contain expense information entered into the application.
+Backups exported through Expense Organizer are encrypted using a password chosen by the user. The backup's expense data is encrypted, not merely hidden behind a password prompt. The password must be at least 8 characters long, and the same password is required to import the backup.
 
-> **Important:** Exported files are currently not encrypted.
->
-> Anyone who obtains access to an exported file may be able to read its contents.
->
-> Users are encouraged to store exported files securely and avoid sharing them with unauthorized individuals.
+> **Important:** Keep your backup password safe. If you forget it, the encrypted backup cannot be imported.
+
+The app uses the password locally to encrypt or decrypt the backup; it is not sent to the developer. Anyone who obtains both the backup file and its password may access the information in it. Users are responsible for securely storing exported files and passwords and for any information they voluntarily share outside the application.
 
 ## 5. Data Security
 
-Expense Organizer stores expense information locally on the user's device.
-
-The application currently does not implement additional encryption for its locally stored database or exported files.
+Expense Organizer stores expense information locally on the user's device. The local database is not encrypted by the application. Exporting a password-protected backup does not encrypt the local database.
 
 The security of locally stored information also depends on the security of the user's device.
 
